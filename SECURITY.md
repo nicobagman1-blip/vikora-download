@@ -2,7 +2,7 @@
 
 ## Reporting a problem
 
-If you find a security problem in Arkora, please report it privately: open this repository's
+If you find a security problem in Vikora, please report it privately: open this repository's
 **Security** tab and choose **Report a vulnerability**. Please don't open a public issue, so the
 problem isn't known to others before it is fixed.
 
